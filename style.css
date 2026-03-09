@@ -1,0 +1,15 @@
+h1 {
+    text-align:center;
+}
+
+p {
+    width:600px;
+}
+
+#main {
+    color:red;
+}
+
+.link {
+    border: 2px solid black
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color:blue; font-size:24">Hello World</h1> 
+    <h2>imagine a funny subtitle</h2>
+    <p><b>Hello</b>, my name is Luna Correia</p>
+    <p id="main">wait, why did I use bold text for the hello only? Eh I guess 
+        it doesn't actually matter. And now I'm lampshading it too</p>
+
+    <button id="navigateButton">go to another page</button>
+
+    <script>
+        const navigateButton = document.getElementById('navigateButton')
+        navigateButton.addEventListener('click', function(){
+            window.location.href='https://www.google.com'
+        })
+    </script>
+
+    <p><a href="https://www.northeastern.edu" class="link">here's a link to the NEU website</a></p>
+
+    <p><a href="test.html">here's the test page</a></p>
+
+    <ul>
+        <li>list item 1</li>
+        <li>list item 2 </li>
+    </ul>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Brooks_Chase_Ranger_of_Jolly_Dogs_Jack_Russell.jpg">
+
+</body>
+</html>
